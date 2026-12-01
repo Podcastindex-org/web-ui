@@ -1,5 +1,33 @@
 [
   {
+    "appName": "Lattercast",
+    "appType": [
+      "app",
+      "podcast player"
+    ],
+    "tagLine": "A podcast player for people who listen to keep up. Each show you follow stays on its latest episode, so nothing piles up. Shows chapters and transcripts, and can generate them on the device when a feed has none.",
+    "appUrl": "https://lattercast.com",
+    "appIconUrl": "lattercast.png",
+    "platforms": [
+      "Mobile",
+      "iOS",
+      "iPad OS"
+    ],
+    "platformLinks": {
+      "iOS": "https://apps.apple.com/app/id6759993583"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://lattercast.com/manual/#chapters"
+      },
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://lattercast.com/manual/#transcript"
+      }
+    ]
+  },
+  {
     "appName": "Podcast Transcript Scraper (Apify)",
     "appType": [
       "other"
