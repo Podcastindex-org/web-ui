@@ -5750,5 +5750,58 @@
         "elementName": "Transcript"
       }
     ]
+  },
+  {
+    "appName": "Dovetail from PRX",
+    "appType": [
+      "hosting"
+    ],
+    "tagLine": "Podcast hosting trusted by professionals. Grow your audience, monetize your show and build long-term sustainability, with listener privacy built in. Scales from independent creators to industry leaders.",
+    "appUrl": "https://dovetail.prx.org",
+    "appIconUrl": "dovetail-prx.png",
+    "platforms": [
+      "Web"
+    ],
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/30092493221659-Providing-Episode-Transcripts-in-Dovetail-Podcasts"
+      },
+      {
+        "elementName": "Locked",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/29885693847579-What-podcasting-2-0-tags-does-Dovetail-support"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/29885693847579-What-podcasting-2-0-tags-does-Dovetail-support"
+      },
+      {
+        "elementName": "GUID",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/29885693847579-What-podcasting-2-0-tags-does-Dovetail-support"
+      },
+      {
+        "elementName": "Person",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/29885693847579-What-podcasting-2-0-tags-does-Dovetail-support"
+      },
+      {
+        "elementName": "Location",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/29885693847579-What-podcasting-2-0-tags-does-Dovetail-support"
+      },
+      {
+        "elementName": "Value",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/9901810244251-How-can-I-set-up-micropayments-for-my-podcast"
+      },
+      {
+        "elementName": "Podping",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/29885693847579-What-podcasting-2-0-tags-does-Dovetail-support"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://help.prx.org/hc/en-us/articles/29885693847579-What-podcasting-2-0-tags-does-Dovetail-support"
+      },
+      {
+        "elementName": "OP3"
+      }
+    ]
   }
 ]
