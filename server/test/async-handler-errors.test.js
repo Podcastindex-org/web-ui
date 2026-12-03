@@ -99,7 +99,11 @@ async function run() {
     )
 
     // --- Podcast page: lookup failure must not crash the page route ---
-    const page = await get('/podcast/920666?episode=123')
+    // (only crawlers get the server-side lookup, so send a crawler UA)
+    const page = await fetch(base + '/podcast/920666?episode=123', {
+      timeout: 5000,
+      headers: { 'User-Agent': 'facebookexternalhit/1.1' },
+    })
     check('podcast page does not answer 502 when its lookup fails', () =>
       assert.notStrictEqual(page.status, 502)
     )

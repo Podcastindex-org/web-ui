@@ -130,7 +130,16 @@ const apiAdd = require('podcast-index-api')(
 app.set('view engine', 'ejs')
 app.set('views', './server/views')
 
+// One line per request to stdout. On by default; set LOG_REQUESTS=false to
+// turn it off (it adds up to tens of MB a day wherever stdout is captured).
+const LOG_REQUESTS = process.env.LOG_REQUESTS !== 'false'
+
 app.use((req, res, next) => {
+  if (!LOG_REQUESTS) {
+    next()
+    return
+  }
+
   const { rawHeaders, httpVersion, method, socket, url } = req
   const { remoteAddress, remoteFamily } = socket
 
@@ -179,6 +188,53 @@ app.use((req, res, next) => {
 const powMiddleware = createPowMiddleware({
   difficulty: POW_DIFFICULTY
 })
+
+// Link-preview and search crawlers that read a page's title/description/image
+// meta tags without running its JavaScript. Only these get the server-side
+// podcast lookup on /podcast/:id pages, because that lookup is an upstream API
+// call with no proof of work: scrapers were using it to skip the PoW on /api.
+// User agents can be faked; a Cloudflare rule that only lets verified bots
+// (cf.client.bot) use these names closes that gap.
+const PREVIEW_CRAWLER_PATTERN = new RegExp(
+  [
+    // social networks and messengers (iMessage uses the Facebook/Twitter ones)
+    'facebookexternalhit',
+    'facebookcatalog',
+    'meta-externalagent',
+    'Twitterbot',
+    'LinkedInBot',
+    'Pinterest',
+    'redditbot',
+    'Slackbot',
+    'Slack-ImgProxy',
+    'Discordbot',
+    'WhatsApp',
+    'TelegramBot',
+    'SkypeUriPreview',
+    'vkShare',
+    'Embedly',
+    'Iframely',
+    // fediverse servers fetching link cards
+    'Mastodon',
+    'Pleroma',
+    'Akkoma',
+    'Misskey',
+    'Friendica',
+    'Bluesky',
+    // search engines
+    'Googlebot',
+    'Google-InspectionTool',
+    'bingbot',
+    'Applebot',
+    'DuckDuckBot',
+    'YandexBot',
+  ].join('|'),
+  'i'
+)
+
+function isPreviewCrawler(req) {
+  return PREVIEW_CRAWLER_PATTERN.test(req.header('user-agent') || '')
+}
 
 
 // ------------------------------------------------
@@ -539,8 +595,14 @@ app.use('/podcast/:podcastid(\\d+)', async (req, res) => {
     path: req.originalUrl,
   }
 
-  // If the lookup fails, render the page with the default tags; the UI loads
-  // the podcast itself.
+  // Only crawlers that read meta tags get the server-side lookup. Browsers get
+  // the default tags and the UI loads the podcast through the proof-of-work
+  // protected /api routes. If the lookup fails, render the default tags too.
+  if (!isPreviewCrawler(req)) {
+    res.render('index', params)
+    return
+  }
+
   try {
     if (req.query.episode) {
       // /podcast/41504?episode=15576217793
