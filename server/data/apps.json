@@ -1,5 +1,63 @@
 [
   {
+    "appName": "Podcrate",
+    "appType": [
+      "app",
+      "podcast player"
+    ],
+    "tagLine": "Free podcast player with no account needed. Transcripts you can tap to seek, chapters with artwork, silence trimming and volume boost per show, private feeds, offline downloads and Android Auto.",
+    "appUrl": "https://podcrate.app",
+    "appIconUrl": "podcrate.png",
+    "platforms": [
+      "Android",
+      "Mobile"
+    ],
+    "platformLinks": {
+      "Android": "https://play.google.com/store/apps/details?id=app.podcrate"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript"
+      },
+      {
+        "elementName": "Chapters"
+      },
+      {
+        "elementName": "Search"
+      },
+      {
+        "elementName": "Funding"
+      },
+      {
+        "elementName": "Person"
+      },
+      {
+        "elementName": "Soundbite"
+      },
+      {
+        "elementName": "Trailer"
+      },
+      {
+        "elementName": "Live Item"
+      },
+      {
+        "elementName": "Content Link"
+      },
+      {
+        "elementName": "Podroll"
+      },
+      {
+        "elementName": "Remote Item"
+      },
+      {
+        "elementName": "Social Interact"
+      },
+      {
+        "elementName": "Medium"
+      }
+    ]
+  },
+  {
     "appName": "Lattercast",
     "appType": [
       "app",
