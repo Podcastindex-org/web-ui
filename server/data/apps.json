@@ -1,5 +1,24 @@
 [
   {
+    "appName": "Podcast to Drive",
+    "appType": [
+      "app",
+      "open source"
+    ],
+    "tagLine": "A podcast manager that runs in your own Google Sheets and Google Drive, with a Hebrew interface. Subscribe by search, RSS address or OPML, and new episodes download to a folder in your Google Drive in the background, with their descriptions.",
+    "appUrl": "https://moyshiginzburg.github.io/podcast-to-drive/",
+    "appIconUrl": "podcasttodrive.png",
+    "platforms": [
+      "Web"
+    ],
+    "supportedElements": [
+      {
+        "elementName": "Search",
+        "elementURL": "https://github.com/moyshiginzburg/podcast-to-drive#-podcast-search-sources"
+      }
+    ]
+  },
+  {
     "appName": "Lattercast",
     "appType": [
       "app",
