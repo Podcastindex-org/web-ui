@@ -757,7 +757,7 @@
   },
   {
     "appName": "Fountain",
-    "appType": ["app", "podcast player", "hosting"],
+    "appType": ["app", "podcast player", "hosting", "video"],
     "appUrl": "https://www.fountain.fm",
     "appIconUrl": "fountain.png",
     "platforms": ["iOS", "Android", "Mobile", "Web"],
@@ -766,10 +766,6 @@
       "iOS": "https://apps.apple.com/app/fountain-podcast-player/id1576394424"
     },
     "supportedElements": [
-      {
-        "elementName": "Video",
-        "elementURL": "https://blog.fountain.fm/p/video-podcasts"
-      },
       {
         "elementName": "Alternate Enclosure",
         "elementURL": "https://blog.fountain.fm/p/video-podcasts"
@@ -840,7 +836,7 @@
   },
   {
     "appName": "Podcast Guru",
-    "appType": ["app", "podcast player"],
+    "appType": ["app", "podcast player", "video"],
     "appUrl": "https://podcastguru.io",
     "appIconUrl": "podcastguru.jpg",
     "platforms": ["Android", "Mobile", "macOS", "iOS"],
@@ -910,9 +906,6 @@
       },
       {
         "elementName": "Podroll"
-      },
-      {
-        "elementName": "Video"
       },
       {
         "elementName": "Alternate Enclosure"
@@ -3058,9 +3051,6 @@
         "elementName": "Chat"
       },
       {
-        "elementName": "Video"
-      },
-      {
         "elementName": "Image"
       },
       {
@@ -4607,9 +4597,6 @@
         "elementName": "Podping"
       },
       {
-        "elementName": "Video"
-      },
-      {
         "elementName": "Publisher"
       },
       {
@@ -4659,9 +4646,6 @@
         "elementName": "GUID"
       },
       {
-        "elementName": "Video"
-      },
-      {
         "elementName": "Publisher"
       },
       {
@@ -4675,7 +4659,8 @@
       "hosting",
       "website",
       "app",
-      "open source"
+      "open source",
+      "video"
     ],
     "appUrl": "https://musicsideproject.com",
     "appIconUrl": "msp2.png",
@@ -4731,9 +4716,6 @@
       },
       {
         "elementName": "Podping"
-      },
-      {
-        "elementName": "Video"
       }
     ]
   },
@@ -4744,7 +4726,8 @@
       "music player",
       "app",
       "website",
-      "open source"
+      "open source",
+      "video"
     ],
     "appUrl": "https://boostmebitch.com",
     "appIconUrl": "boostmebitch.png",
@@ -4803,9 +4786,6 @@
         "elementName": "Social Interact"
       },
       {
-        "elementName": "Video"
-      },
-      {
         "elementName": "Alternate Enclosure"
       },
       {
@@ -4829,7 +4809,8 @@
       "music player",
       "app",
       "website",
-      "open source"
+      "open source",
+      "video"
     ],
     "appUrl": "https://boostmebuddy.com",
     "appIconUrl": "boostmebuddy.png",
@@ -4888,9 +4869,6 @@
         "elementName": "Social Interact"
       },
       {
-        "elementName": "Video"
-      },
-      {
         "elementName": "Alternate Enclosure"
       },
       {
@@ -4909,7 +4887,7 @@
   },
   {
     "appName": "boxlore",
-    "appType": ["app", "podcast player"],
+    "appType": ["app", "podcast player", "video"],
     "appUrl": "https://github.com/boxcreate/boxlore",
     "appIconUrl": "boxlore.png",
     "tagLine": "Experience podcasts with boxlore, a fluid and distraction-free player built for those who value clean design and absolute transparency.",
@@ -4962,9 +4940,6 @@
       },
       {
         "elementName": "Update Frequency"
-      },
-      {
-        "elementName": "Video"
       },
       {
         "elementName": "Search"
@@ -5315,7 +5290,8 @@
     "appName": "Spool",
     "appType": [
       "podcast player",
-      "app"
+      "app",
+      "video"
     ],
     "appUrl": "https://spoolcast.ca",
     "appIconUrl": "spool.png",
@@ -5400,10 +5376,6 @@
       },
       {
         "elementName": "Alternate Enclosure",
-        "elementURL": "https://spoolcast.ca/podcasting20/#alternate-enclosure"
-      },
-      {
-        "elementName": "Video",
         "elementURL": "https://spoolcast.ca/podcasting20/#alternate-enclosure"
       },
       {
@@ -5619,10 +5591,6 @@
       {
         "elementName": "Transcript",
         "elementURL": "https://showsandstories.com/en/podcasting-2-0#transcript"
-      },
-      {
-        "elementName": "Video",
-        "elementURL": "https://showsandstories.com/en/podcasting-2-0#video"
       },
       {
         "elementName": "Person",
