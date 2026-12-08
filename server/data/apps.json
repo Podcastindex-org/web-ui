@@ -1,5 +1,115 @@
 [
   {
+    "appName": "ShowHub",
+    "appType": [
+      "website",
+      "hosting",
+      "wordpress plugin",
+      "video"
+    ],
+    "tagLine": "Turns a podcast's RSS feed into its own website, with a page, transcript, and chapters for every episode.",
+    "appUrl": "https://showhubco.com",
+    "appIconUrl": "showhub.png",
+    "platforms": [
+      "Web",
+      "Wordpress"
+    ],
+    "platformLinks": {
+      "Web": "https://showhubco.com",
+      "Wordpress": "https://wordpress.org/plugins/showhub/"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#transcript"
+      },
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#chapters"
+      },
+      {
+        "elementName": "Person",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#person"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#funding"
+      },
+      {
+        "elementName": "Season",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#season"
+      },
+      {
+        "elementName": "Episode",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#episode"
+      },
+      {
+        "elementName": "Soundbite",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#soundbite"
+      },
+      {
+        "elementName": "Location",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#location"
+      },
+      {
+        "elementName": "License",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#license"
+      },
+      {
+        "elementName": "Trailer",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#trailer"
+      },
+      {
+        "elementName": "Podroll",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#podroll"
+      },
+      {
+        "elementName": "Remote Item",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#remote-item"
+      },
+      {
+        "elementName": "GUID",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#guid"
+      },
+      {
+        "elementName": "Medium",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#medium"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#search"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#alternate-enclosure"
+      },
+      {
+        "elementName": "Locked",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#locked"
+      },
+      {
+        "elementName": "Image",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#image"
+      },
+      {
+        "elementName": "Update Frequency",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#update-frequency"
+      },
+      {
+        "elementName": "Live Item",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#live-item"
+      },
+      {
+        "elementName": "Txt",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#txt"
+      },
+      {
+        "elementName": "Podping",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#podping"
+      }
+    ]
+  },
+  {
     "appName": "Lattercast",
     "appType": [
       "app",
