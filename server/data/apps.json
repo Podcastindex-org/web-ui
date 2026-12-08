@@ -17,43 +17,52 @@
     },
     "supportedElements": [
       {
-        "elementName": "Transcript"
+        "elementName": "Transcript",
+        "elementURL": "https://podcrate.app/podcasting20.html#transcript"
       },
       {
-        "elementName": "Chapters"
+        "elementName": "Chapters",
+        "elementURL": "https://podcrate.app/podcasting20.html#chapters"
       },
       {
-        "elementName": "Search"
+        "elementName": "Search",
+        "elementURL": "https://podcrate.app/podcasting20.html#search"
       },
       {
-        "elementName": "Funding"
+        "elementName": "Funding",
+        "elementURL": "https://podcrate.app/podcasting20.html#funding"
       },
       {
-        "elementName": "Person"
+        "elementName": "Person",
+        "elementURL": "https://podcrate.app/podcasting20.html#person"
       },
       {
-        "elementName": "Soundbite"
+        "elementName": "Soundbite",
+        "elementURL": "https://podcrate.app/podcasting20.html#soundbite"
       },
       {
-        "elementName": "Trailer"
+        "elementName": "Trailer",
+        "elementURL": "https://podcrate.app/podcasting20.html#trailer"
       },
       {
-        "elementName": "Live Item"
+        "elementName": "Live Item",
+        "elementURL": "https://podcrate.app/podcasting20.html#live-item"
       },
       {
-        "elementName": "Content Link"
+        "elementName": "Podroll",
+        "elementURL": "https://podcrate.app/podcasting20.html#podroll"
       },
       {
-        "elementName": "Podroll"
+        "elementName": "Remote Item",
+        "elementURL": "https://podcrate.app/podcasting20.html#remote-item"
       },
       {
-        "elementName": "Remote Item"
+        "elementName": "Social Interact",
+        "elementURL": "https://podcrate.app/podcasting20.html#social-interact"
       },
       {
-        "elementName": "Social Interact"
-      },
-      {
-        "elementName": "Medium"
+        "elementName": "Medium",
+        "elementURL": "https://podcrate.app/podcasting20.html#medium"
       }
     ]
   },
