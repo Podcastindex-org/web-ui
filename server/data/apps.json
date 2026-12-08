@@ -1,5 +1,72 @@
 [
   {
+    "appName": "Podcrate",
+    "appType": [
+      "app",
+      "podcast player"
+    ],
+    "tagLine": "Free podcast player with no account needed. Transcripts you can tap to seek, chapters with artwork, silence trimming and volume boost per show, private feeds, offline downloads and Android Auto.",
+    "appUrl": "https://podcrate.app",
+    "appIconUrl": "podcrate.png",
+    "platforms": [
+      "Android",
+      "Mobile"
+    ],
+    "platformLinks": {
+      "Android": "https://play.google.com/store/apps/details?id=app.podcrate"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://podcrate.app/podcasting20.html#transcript"
+      },
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://podcrate.app/podcasting20.html#chapters"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://podcrate.app/podcasting20.html#search"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://podcrate.app/podcasting20.html#funding"
+      },
+      {
+        "elementName": "Person",
+        "elementURL": "https://podcrate.app/podcasting20.html#person"
+      },
+      {
+        "elementName": "Soundbite",
+        "elementURL": "https://podcrate.app/podcasting20.html#soundbite"
+      },
+      {
+        "elementName": "Trailer",
+        "elementURL": "https://podcrate.app/podcasting20.html#trailer"
+      },
+      {
+        "elementName": "Live Item",
+        "elementURL": "https://podcrate.app/podcasting20.html#live-item"
+      },
+      {
+        "elementName": "Podroll",
+        "elementURL": "https://podcrate.app/podcasting20.html#podroll"
+      },
+      {
+        "elementName": "Remote Item",
+        "elementURL": "https://podcrate.app/podcasting20.html#remote-item"
+      },
+      {
+        "elementName": "Social Interact",
+        "elementURL": "https://podcrate.app/podcasting20.html#social-interact"
+      },
+      {
+        "elementName": "Medium",
+        "elementURL": "https://podcrate.app/podcasting20.html#medium"
+      }
+    ]
+  },
+  {
     "appName": "Lattercast",
     "appType": [
       "app",
