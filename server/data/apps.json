@@ -4,7 +4,8 @@
     "appType": [
       "website",
       "hosting",
-      "wordpress plugin"
+      "wordpress plugin",
+      "video"
     ],
     "tagLine": "Turns a podcast's RSS feed into its own website, with a page, transcript, and chapters for every episode.",
     "appUrl": "https://showhubco.com",
@@ -81,10 +82,6 @@
       {
         "elementName": "Alternate Enclosure",
         "elementURL": "https://docs.showhubco.com/podcasting-2-0#alternate-enclosure"
-      },
-      {
-        "elementName": "Video",
-        "elementURL": "https://docs.showhubco.com/podcasting-2-0#video"
       },
       {
         "elementName": "Locked",
