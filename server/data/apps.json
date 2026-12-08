@@ -105,6 +105,10 @@
       {
         "elementName": "Txt",
         "elementURL": "https://docs.showhubco.com/podcasting-2-0#txt"
+      },
+      {
+        "elementName": "Podping",
+        "elementURL": "https://docs.showhubco.com/podcasting-2-0#podping"
       }
     ]
   },
