@@ -1,4 +1,12 @@
-[
+[  {
+    "appName": "LorenzoFi",
+    "appType": ["app", "podcast player"],
+    "tagLine": "A free, creator-first podcast player. The original file, untouched.",
+    "appUrl": "https://lorenzofi.com",
+    "appIconUrl": "lorenzofi.png",
+    "platforms": ["Web"],
+    "supportedElements": []
+  },
   {
     "appName": "Lattercast",
     "appType": [
