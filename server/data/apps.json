@@ -1,5 +1,27 @@
 [
   {
+    "appName": "hark",
+    "appType": [
+      "app",
+      "podcast player",
+      "open source"
+    ],
+    "tagLine": "A light podcast player for the terminal, on Linux, macOS and Windows. Plays any public feed with its own audio engine, no account. Keeps your place, speeds up speech without changing the pitch, and shows chapters.",
+    "appUrl": "https://github.com/junaydirfan/hark",
+    "appIconUrl": "hark.png",
+    "platforms": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://github.com/junaydirfan/hark#features"
+      }
+    ]
+  },
+  {
     "appName": "ShowHub",
     "appType": [
       "website",
