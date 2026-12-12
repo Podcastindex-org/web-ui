@@ -17,25 +17,25 @@
     },
     "supportedElements": [
       {
-        "elementName": "Transcript", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D737"
+        "elementName": "Transcript", "elementURL": "https://podcasting2.org/docs/podcast-namespace/tags/transcript"
       },
       {
-        "elementName": "Chapters", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D737"
+        "elementName": "Chapters", "elementURL": "https://podcasting2.org/docs/podcast-namespace/tags/chapters"
       },
       {
-        "elementName": "Funding", "elementURL": "https://lorenzofi.com/#pod/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers"
+        "elementName": "Funding", "elementURL": "https://podcasting2.org/docs/podcast-namespace/tags/funding"
       },
       {
-        "elementName": "Person", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D495"
+        "elementName": "Person", "elementURL": "https://podcasting2.org/docs/podcast-namespace/tags/person"
       },
       {
-        "elementName": "Season", "elementURL": "https://lorenzofi.com/#pod/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers"
+        "elementName": "Season", "elementURL": "https://podcasting2.org/docs/podcast-namespace/tags/season"
       },
       {
-        "elementName": "Episode", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D495"
+        "elementName": "Episode", "elementURL": "https://podcasting2.org/docs/podcast-namespace/tags/episode"
       },
       {
-        "elementName": "Live Item", "elementURL": "https://lorenzofi.com/#live"
+        "elementName": "Live Item", "elementURL": "https://podcasting2.org/docs/podcast-namespace/tags/live-item"
       }
     ]
   },
