@@ -17,25 +17,25 @@
     },
     "supportedElements": [
       {
-        "elementName": "Transcript"
+        "elementName": "Transcript", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D737"
       },
       {
-        "elementName": "Chapters"
+        "elementName": "Chapters", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D737"
       },
       {
-        "elementName": "Funding"
+        "elementName": "Funding", "elementURL": "https://lorenzofi.com/#pod/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers"
       },
       {
-        "elementName": "Person"
+        "elementName": "Person", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D495"
       },
       {
-        "elementName": "Season"
+        "elementName": "Season", "elementURL": "https://lorenzofi.com/#pod/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers"
       },
       {
-        "elementName": "Episode"
+        "elementName": "Episode", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D495"
       },
       {
-        "elementName": "Live Item"
+        "elementName": "Live Item", "elementURL": "https://lorenzofi.com/#live"
       }
     ]
   },
