@@ -252,7 +252,7 @@
       "app",
       "podcast player"
     ],
-    "tagLine": "Podcast player for Android and iOS: up to 5x speed, volume boost, transcripts, chapters, Android Auto and Chromecast.",
+    "tagLine": "Podcast player for Android and iOS: transcribes any episode on the phone, shows publisher transcripts and chapters, up to 5x speed, Android Auto and Chromecast.",
     "appUrl": "https://jonathanantoine.com/podcast.html",
     "appIconUrl": "podcaststracker.png",
     "platforms": [
@@ -273,6 +273,15 @@
       },
       {
         "elementName": "Podroll"
+      },
+      {
+        "elementName": "Funding"
+      },
+      {
+        "elementName": "Season"
+      },
+      {
+        "elementName": "Episode"
       }
     ]
   },
