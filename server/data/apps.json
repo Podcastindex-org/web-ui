@@ -1,5 +1,38 @@
 [
   {
+    "appName": "Listenjar",
+    "appType": [
+      "app",
+      "podcast player",
+      "open source"
+    ],
+    "tagLine": "A podcast app that plays YouTube too. Every podcast and any YouTube video play free, with no account. Open source.",
+    "appUrl": "https://listenjar.com/",
+    "appIconUrl": "listenjar.png",
+    "platforms": [
+      "Mobile",
+      "Android",
+      "iOS",
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformLinks": {
+      "Android": "https://github.com/listenjar/app/releases/latest",
+      "iOS": "https://testflight.apple.com/join/HHHDHV2a"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://github.com/listenjar/app/blob/master/packages/desktop/lib/transcript.dart"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://github.com/listenjar/app/blob/master/packages/desktop/lib/rss.dart"
+      }
+    ]
+  },
+  {
     "appName": "hark",
     "appType": [
       "app",
