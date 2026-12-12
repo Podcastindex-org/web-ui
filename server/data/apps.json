@@ -1,5 +1,85 @@
 [
   {
+    "appName": "LorenzoFi",
+    "appType": [
+      "app",
+      "website",
+      "podcast player"
+    ],
+    "tagLine": "Free podcast player. Plays the original file — no re-encode. Indies first. No account.",
+    "appUrl": "https://lorenzofi.com",
+    "appIconUrl": "lorenzofi.png",
+    "platforms": [
+      "Web"
+    ],
+    "platformLinks": {
+      "Web": "https://lorenzofi.com"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D737"
+      },
+      {
+        "elementName": "Chapters", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D737"
+      },
+      {
+        "elementName": "Funding", "elementURL": "https://lorenzofi.com/#pod/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers"
+      },
+      {
+        "elementName": "Person", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D495"
+      },
+      {
+        "elementName": "Season", "elementURL": "https://lorenzofi.com/#pod/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers"
+      },
+      {
+        "elementName": "Episode", "elementURL": "https://lorenzofi.com/#ep/https%3A%2F%2Ffeeds.podcastanswers.com%2Fpodcast-answers/https%3A%2F%2Fpodcastanswers.com%2F%3Fp%3D495"
+      },
+      {
+        "elementName": "Live Item", "elementURL": "https://lorenzofi.com/#live"
+      }
+    ]
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
     "appName": "hark",
     "appType": [
       "app",
