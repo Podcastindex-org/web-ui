@@ -5725,6 +5725,10 @@
       {
         "elementName": "Episode",
         "elementURL": "https://wolfpawtv.com/podcasting20.html#episode"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://wolfpawtv.com/podcasting20.html#alternate-enclosure"
       }
     ]
   },
