@@ -5991,5 +5991,39 @@
         "elementName": "OP3"
       }
     ]
+  },
+  {
+    "appName": "HiddenPod",
+    "appType": [
+      "app",
+      "podcast player",
+      "website"
+    ],
+    "tagLine": "A podcast player that ranks shows on episode quality instead of popularity, with a score and a plain-language rationale behind every ranking — because great episodes deserve to be heard.",
+    "appUrl": "https://hiddenpod.com",
+    "appIconUrl": "hiddenpod.png",
+    "platforms": [
+      "iOS",
+      "Mobile",
+      "Web"
+    ],
+    "platformLinks": {
+      "iOS": "https://apps.apple.com/us/app/hiddenpod/id6813945917",
+      "Web": "https://hiddenpod.com"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://hiddenpod.com/bot#podcast-transcript"
+      },
+      {
+        "elementName": "Txt",
+        "elementURL": "https://hiddenpod.com/bot#podcast-txt"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://hiddenpod.com/bot#search"
+      }
+    ]
   }
 ]
