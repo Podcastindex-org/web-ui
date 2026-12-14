@@ -5986,10 +5986,16 @@
     },
     "supportedElements": [
       {
-        "elementName": "Transcript"
+        "elementName": "Transcript",
+        "elementURL": "https://hiddenpod.com/bot#podcast-transcript"
       },
       {
-        "elementName": "Txt"
+        "elementName": "Txt",
+        "elementURL": "https://hiddenpod.com/bot#podcast-txt"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://hiddenpod.com/bot#search"
       }
     ]
   }
