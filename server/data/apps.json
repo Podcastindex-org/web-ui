@@ -1,5 +1,28 @@
 [
   {
+    "appName": "PlayCast",
+    "appType": [
+      "app",
+      "podcast player"
+    ],
+    "tagLine": "A podcast player that needs no account and no server. Subscriptions, feed updates, playback positions and downloads all stay on your iPhone. Shows chapters, and imports and exports OPML.",
+    "appUrl": "https://hamirilo.pages.dev/playcast/",
+    "appIconUrl": "playcast.png",
+    "platforms": [
+      "Mobile",
+      "iOS"
+    ],
+    "platformLinks": {
+      "iOS": "https://apps.apple.com/app/id6841002138"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://hamirilo.pages.dev/playcast/#:~:text=Supports%20Podcasting%202%2E0"
+      }
+    ]
+  },
+  {
     "appName": "Listenjar",
     "appType": [
       "app",
