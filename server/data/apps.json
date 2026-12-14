@@ -6,7 +6,7 @@
       "podcast player"
     ],
     "tagLine": "A podcast player that needs no account and no server. Subscriptions, feed updates, playback positions and downloads all stay on your iPhone. Shows chapters, and imports and exports OPML.",
-    "appUrl": "https://hamirilo.pages.dev/playcast/support",
+    "appUrl": "https://hamirilo.pages.dev/playcast/",
     "appIconUrl": "playcast.png",
     "platforms": [
       "Mobile",
@@ -17,7 +17,8 @@
     },
     "supportedElements": [
       {
-        "elementName": "Chapters"
+        "elementName": "Chapters",
+        "elementURL": "https://hamirilo.pages.dev/playcast/"
       }
     ]
   },
