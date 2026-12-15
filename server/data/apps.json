@@ -5359,16 +5359,20 @@
     },
     "supportedElements": [
       {
-        "elementName": "Transcript"
+        "elementName": "Transcript",
+        "elementURL": "https://parasocial.fm/guide#act-transcripts"
       },
       {
-        "elementName": "Chapters"
+        "elementName": "Chapters",
+        "elementURL": "https://parasocial.fm/guide#act-chapters"
       },
       {
-        "elementName": "Podping"
+        "elementName": "Podping",
+        "elementURL": "https://parasocial.fm/guide#act-new-episodes"
       },
       {
-        "elementName": "Search"
+        "elementName": "Search",
+        "elementURL": "https://parasocial.fm/guide#act-search"
       }
     ]
   },
