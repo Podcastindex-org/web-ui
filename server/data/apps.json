@@ -5342,31 +5342,37 @@
       "app",
       "podcast player"
     ],
-    "tagLine": "A podcast player for iPhone, iPad and Mac by Super Simple. Listening to podcasts should be a joy.",
+    "tagLine": "A free and feature-rich podcast player for iPhone, iPad, Mac, Apple Watch and Apple TV by Super Simple. Listening to podcasts should be a joy.",
     "appUrl": "https://parasocial.fm",
     "appIconUrl": "parasocial.png",
     "platforms": [
       "iOS",
       "iPad OS",
       "macOS",
+      "Apple TV",
       "Mobile"
     ],
     "platformLinks": {
       "iOS": "https://apps.apple.com/app/id6792017587",
-      "macOS": "https://apps.apple.com/app/id6792017587"
+      "macOS": "https://apps.apple.com/app/id6792017587",
+      "Apple TV": "https://apps.apple.com/app/id6792017587"
     },
     "supportedElements": [
       {
-        "elementName": "Transcript"
+        "elementName": "Transcript",
+        "elementURL": "https://parasocial.fm/guide#act-transcripts"
       },
       {
-        "elementName": "Chapters"
+        "elementName": "Chapters",
+        "elementURL": "https://parasocial.fm/guide#act-chapters"
       },
       {
-        "elementName": "Podping"
+        "elementName": "Podping",
+        "elementURL": "https://parasocial.fm/guide#act-new-episodes"
       },
       {
-        "elementName": "Search"
+        "elementName": "Search",
+        "elementURL": "https://parasocial.fm/guide#act-search"
       }
     ]
   },
