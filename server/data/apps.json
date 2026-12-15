@@ -338,7 +338,7 @@
       "app",
       "podcast player"
     ],
-    "tagLine": "A podcast player with no ads in the app. Smart Skip jumps past ad aks; offline downloads, Android Auto, CarPlay and a web player at shuttlepodcasts.app.",
+    "tagLine": "A podcast player with no ads in the app. Smart Skip jumps past ad breaks; offline downloads, Android Auto, CarPlay and a web player at shuttlepodcasts.app.",
     "appUrl": "https://shuttlepodcasts.app",
     "appIconUrl": "shuttlepodcasts.png",
     "platforms": [
@@ -349,7 +349,7 @@
     ],
     "platformLinks": {
       "Android": "https://play.google.com/store/apps/details?id=com.simplecityapps.shuttle.podcasts",
-      "iOS": "https://testflight.apple.com/join/NPweyc2T",
+      "iOS": "https://apps.apple.com/app/id6811927996",
       "Web": "https://shuttlepodcasts.app"
     },
     "supportedElements": [
