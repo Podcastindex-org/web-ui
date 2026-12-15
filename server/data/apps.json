@@ -6025,5 +6025,31 @@
         "elementURL": "https://hiddenpod.com/bot#search"
       }
     ]
+  },
+  {
+    "appName": "PodSovereign",
+    "appType": ["hosting", "open source", "self-hosted"],
+    "tagLine": "Self-hosted podcast hosting. Import a feed, copy every file, and serve it from your own server with full iTunes and Podcasting 2.0 support.",
+    "appUrl": "https://podsovereign.app",
+    "appIconUrl": "podsovereign.png",
+    "platforms": ["Web"],
+    "supportedElements": [
+      { "elementName": "Transcript", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/feed/media.ts" },
+      { "elementName": "Chapters", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/chapters.ts" },
+      { "elementName": "Locked", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/show.ts" },
+      { "elementName": "GUID", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/feed/builder.ts" },
+      { "elementName": "Funding", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Value", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Person", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/people.ts" },
+      { "elementName": "Location", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/location.ts" },
+      { "elementName": "Podroll", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Live Item", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/live/live.ts" },
+      { "elementName": "Podping", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/podping/podping.ts" },
+      { "elementName": "License", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Txt", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Medium", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/feed/builder.ts" },
+      { "elementName": "Update Frequency", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "OP3", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/stats/op3.ts" }
+    ]
   }
 ]
