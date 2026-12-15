@@ -6025,5 +6025,31 @@
         "elementURL": "https://hiddenpod.com/bot#search"
       }
     ]
+  },
+  {
+    "appName": "PodSovereign",
+    "appType": ["hosting", "open source", "self-hosted"],
+    "tagLine": "Self-hosted podcast hosting. Import a feed, copy every file, and serve it from your own server with full iTunes and Podcasting 2.0 support.",
+    "appUrl": "https://podsovereign.app",
+    "appIconUrl": "podsovereign.png",
+    "platforms": ["Web"],
+    "supportedElements": [
+      { "elementName": "Transcript" },
+      { "elementName": "Chapters" },
+      { "elementName": "Locked" },
+      { "elementName": "GUID" },
+      { "elementName": "Funding" },
+      { "elementName": "Value" },
+      { "elementName": "Person" },
+      { "elementName": "Location" },
+      { "elementName": "Podroll" },
+      { "elementName": "Live Item" },
+      { "elementName": "Podping" },
+      { "elementName": "License" },
+      { "elementName": "Txt" },
+      { "elementName": "Medium" },
+      { "elementName": "Update Frequency" },
+      { "elementName": "OP3" }
+    ]
   }
 ]
