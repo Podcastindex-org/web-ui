@@ -22,6 +22,10 @@
         "elementURL": "https://listenbox.app/guides/upload-video-to-listenbox/"
       },
       {
+        "elementName": "GUID",
+        "elementURL": "https://listenbox.app/guides/share-your-podcast-feed/#find-your-podcast-guid"
+      },
+      {
         "elementName": "Transcript",
         "elementURL": "https://listenbox.app/guides/upload-an-audio-episode/#add-an-episode"
       }
