@@ -39,46 +39,61 @@
       }
     ]
   },
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    "appName": "PlayCast",
+    "appType": [
+      "app",
+      "podcast player"
+    ],
+    "tagLine": "A podcast player that needs no account and no server. Subscriptions, feed updates, playback positions and downloads all stay on your iPhone. Shows chapters, and imports and exports OPML.",
+    "appUrl": "https://hamirilo.pages.dev/playcast/",
+    "appIconUrl": "playcast.png",
+    "platforms": [
+      "Mobile",
+      "iOS"
+    ],
+    "platformLinks": {
+      "iOS": "https://apps.apple.com/app/id6841002138"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://hamirilo.pages.dev/playcast/#:~:text=Supports%20Podcasting%202%2E0"
+      }
+    ]
+  },
+  {
+    "appName": "Listenjar",
+    "appType": [
+      "app",
+      "podcast player",
+      "open source"
+    ],
+    "tagLine": "A podcast app that plays YouTube too. Every podcast and any YouTube video play free, with no account. Open source.",
+    "appUrl": "https://listenjar.com/",
+    "appIconUrl": "listenjar.png",
+    "platforms": [
+      "Mobile",
+      "Android",
+      "iOS",
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformLinks": {
+      "Android": "https://github.com/listenjar/app/releases/latest",
+      "iOS": "https://testflight.apple.com/join/HHHDHV2a"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://github.com/listenjar/app/blob/master/packages/desktop/lib/transcript.dart"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://github.com/listenjar/app/blob/master/packages/desktop/lib/rss.dart"
+      }
+    ]
+  },
   {
     "appName": "hark",
     "appType": [
@@ -362,7 +377,7 @@
       "app",
       "podcast player"
     ],
-    "tagLine": "A podcast player with no ads in the app. Smart Skip jumps past ad aks; offline downloads, Android Auto, CarPlay and a web player at shuttlepodcasts.app.",
+    "tagLine": "A podcast player with no ads in the app. Smart Skip jumps past ad breaks; offline downloads, Android Auto, CarPlay and a web player at shuttlepodcasts.app.",
     "appUrl": "https://shuttlepodcasts.app",
     "appIconUrl": "shuttlepodcasts.png",
     "platforms": [
@@ -373,7 +388,7 @@
     ],
     "platformLinks": {
       "Android": "https://play.google.com/store/apps/details?id=com.simplecityapps.shuttle.podcasts",
-      "iOS": "https://testflight.apple.com/join/NPweyc2T",
+      "iOS": "https://apps.apple.com/app/id6811927996",
       "Web": "https://shuttlepodcasts.app"
     },
     "supportedElements": [
@@ -5366,31 +5381,37 @@
       "app",
       "podcast player"
     ],
-    "tagLine": "A podcast player for iPhone, iPad and Mac by Super Simple. Listening to podcasts should be a joy.",
+    "tagLine": "A free and feature-rich podcast player for iPhone, iPad, Mac, Apple Watch and Apple TV by Super Simple. Listening to podcasts should be a joy.",
     "appUrl": "https://parasocial.fm",
     "appIconUrl": "parasocial.png",
     "platforms": [
       "iOS",
       "iPad OS",
       "macOS",
+      "Apple TV",
       "Mobile"
     ],
     "platformLinks": {
       "iOS": "https://apps.apple.com/app/id6792017587",
-      "macOS": "https://apps.apple.com/app/id6792017587"
+      "macOS": "https://apps.apple.com/app/id6792017587",
+      "Apple TV": "https://apps.apple.com/app/id6792017587"
     },
     "supportedElements": [
       {
-        "elementName": "Transcript"
+        "elementName": "Transcript",
+        "elementURL": "https://parasocial.fm/guide#act-transcripts"
       },
       {
-        "elementName": "Chapters"
+        "elementName": "Chapters",
+        "elementURL": "https://parasocial.fm/guide#act-chapters"
       },
       {
-        "elementName": "Podping"
+        "elementName": "Podping",
+        "elementURL": "https://parasocial.fm/guide#act-new-episodes"
       },
       {
-        "elementName": "Search"
+        "elementName": "Search",
+        "elementURL": "https://parasocial.fm/guide#act-search"
       }
     ]
   },
@@ -5772,6 +5793,10 @@
       {
         "elementName": "Episode",
         "elementURL": "https://wolfpawtv.com/podcasting20.html#episode"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://wolfpawtv.com/podcasting20.html#alternate-enclosure"
       }
     ]
   },
@@ -6010,6 +6035,66 @@
       {
         "elementName": "OP3"
       }
+    ]
+  },
+  {
+    "appName": "HiddenPod",
+    "appType": [
+      "app",
+      "podcast player",
+      "website"
+    ],
+    "tagLine": "A podcast player that ranks shows on episode quality instead of popularity, with a score and a plain-language rationale behind every ranking — because great episodes deserve to be heard.",
+    "appUrl": "https://hiddenpod.com",
+    "appIconUrl": "hiddenpod.png",
+    "platforms": [
+      "iOS",
+      "Mobile",
+      "Web"
+    ],
+    "platformLinks": {
+      "iOS": "https://apps.apple.com/us/app/hiddenpod/id6813945917",
+      "Web": "https://hiddenpod.com"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://hiddenpod.com/bot#podcast-transcript"
+      },
+      {
+        "elementName": "Txt",
+        "elementURL": "https://hiddenpod.com/bot#podcast-txt"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://hiddenpod.com/bot#search"
+      }
+    ]
+  },
+  {
+    "appName": "PodSovereign",
+    "appType": ["hosting", "open source", "self-hosted"],
+    "tagLine": "Self-hosted podcast hosting. Import a feed, copy every file, and serve it from your own server with full iTunes and Podcasting 2.0 support.",
+    "appUrl": "https://podsovereign.app",
+    "appIconUrl": "podsovereign.png",
+    "platforms": ["Web"],
+    "supportedElements": [
+      { "elementName": "Transcript", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/feed/media.ts" },
+      { "elementName": "Chapters", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/chapters.ts" },
+      { "elementName": "Locked", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/show.ts" },
+      { "elementName": "GUID", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/feed/builder.ts" },
+      { "elementName": "Funding", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Value", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Person", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/people.ts" },
+      { "elementName": "Location", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/location.ts" },
+      { "elementName": "Podroll", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Live Item", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/live/live.ts" },
+      { "elementName": "Podping", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/podping/podping.ts" },
+      { "elementName": "License", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Txt", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "Medium", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/feed/builder.ts" },
+      { "elementName": "Update Frequency", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
+      { "elementName": "OP3", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/stats/op3.ts" }
     ]
   }
 ]
