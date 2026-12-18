@@ -1,5 +1,37 @@
 [
   {
+    "appName": "Listenbox",
+    "appType": [
+      "hosting",
+      "video"
+    ],
+    "tagLine": "Audio and video podcast hosting for YouTube creators and podcast teams, with show websites, adaptive HLS video, analytics, API, and an open-source CLI.",
+    "appUrl": "https://listenbox.app/",
+    "appIconUrl": "listenbox.png",
+    "platforms": [
+      "Web",
+      "macOS",
+      "Windows"
+    ],
+    "platformLinks": {
+      "Web": "https://listenbox.app/"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://listenbox.app/guides/upload-video-to-listenbox/"
+      },
+      {
+        "elementName": "GUID",
+        "elementURL": "https://listenbox.app/guides/share-your-podcast-feed/#find-your-podcast-guid"
+      },
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://listenbox.app/guides/upload-an-audio-episode/#add-an-episode"
+      }
+    ]
+  },
+  {
     "appName": "LorenzoFi",
     "appType": [
       "app",
