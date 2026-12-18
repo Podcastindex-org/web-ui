@@ -5926,7 +5926,8 @@
     "appName": "Yarn",
     "appType": [
       "app",
-      "podcast player"
+      "podcast player",
+      "video"
     ],
     "appUrl": "https://yarnpodcast.app",
     "appIconUrl": "yarn.png",
@@ -5959,6 +5960,10 @@
       {
         "elementName": "GUID",
         "elementURL": "https://yarnpodcast.app/support#podcast-guid"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://yarnpodcast.app/support#podcast-alternate-enclosure"
       }
     ]
   },
