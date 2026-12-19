@@ -6134,5 +6134,20 @@
       { "elementName": "Update Frequency", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
       { "elementName": "OP3", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/stats/op3.ts" }
     ]
+  },
+  {
+    "appName": "Prosper Social",
+    "appType": ["hosting", "podcast player"],
+    "tagLine": "European platform for creators: podcast hosting with RSS distribution, articles and newsletters, monetized with subscriptions, single-episode sales and tips.",
+    "appUrl": "https://prosper-social.com/",
+    "appIconUrl": "prosper-social.png",
+    "platforms": ["Web", "iOS", "Android"],
+    "platformLinks": { "Web": "https://prosper-social.com/podcasts" },
+    "supportedElements": [
+      { "elementName": "GUID" },
+      { "elementName": "Funding" },
+      { "elementName": "Season" },
+      { "elementName": "Episode" }
+    ]
   }
 ]
