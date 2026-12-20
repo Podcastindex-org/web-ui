@@ -6144,10 +6144,8 @@
     "platforms": ["Web", "iOS", "Android"],
     "platformLinks": { "Web": "https://prosper-social.com/podcasts" },
     "supportedElements": [
-      { "elementName": "GUID" },
-      { "elementName": "Funding" },
-      { "elementName": "Season" },
-      { "elementName": "Episode" }
+      { "elementName": "GUID", "elementURL": "https://hub.prosper-social.com/createurs/podcasts#diffusion" },
+      { "elementName": "Funding", "elementURL": "https://hub.prosper-social.com/createurs/podcasts#revenus" }
     ]
   }
 ]
