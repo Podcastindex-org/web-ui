@@ -6134,5 +6134,72 @@
       { "elementName": "Update Frequency", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/publish/tag-fields.ts" },
       { "elementName": "OP3", "elementURL": "https://github.com/rgblack316/PodSovereign/blob/main/server/src/stats/op3.ts" }
     ]
+  },
+  {
+    "appName": "Podscud",
+    "appType": [
+      "app",
+      "podcast player",
+      "website"
+    ],
+    "tagLine": "Open podcast app with Podcasting 2.0 chapters, transcripts, cast, funding, trailers, license metadata, update frequency, GUID, Podping, alternate enclosures, search, soundbites and value metadata.",
+    "appUrl": "https://podscud.com",
+    "appIconUrl": "podscud.png",
+    "platforms": [
+      "Web",
+      "iOS",
+      "iPad OS",
+      "Android"
+    ],
+    "platformLinks": {
+      "Web": "https://podscud.com",
+      "iOS": "https://apps.apple.com/us/app/podscud-podcast-player/id6837973897",
+      "Android": "https://play.google.com/store/apps/details?id=com.podscud.app"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Chapters"
+      },
+      {
+        "elementName": "Transcript"
+      },
+      {
+        "elementName": "Person"
+      },
+      {
+        "elementName": "Funding"
+      },
+      {
+        "elementName": "Trailer"
+      },
+      {
+        "elementName": "License"
+      },
+      {
+        "elementName": "Update Frequency"
+      },
+      {
+        "elementName": "Podping"
+      },
+      {
+        "elementName": "Alternate Enclosure"
+      },
+      {
+        "elementName": "GUID"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://podscud.com/discover"
+      },
+      {
+        "elementName": "Block"
+      },
+      {
+        "elementName": "Soundbite"
+      },
+      {
+        "elementName": "Value"
+      }
+    ]
   }
 ]
