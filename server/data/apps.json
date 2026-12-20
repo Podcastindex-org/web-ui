@@ -1,5 +1,82 @@
 [
   {
+    "appName": "Podsmith",
+    "appType": [
+      "app",
+      "podcast player",
+      "video"
+    ],
+    "tagLine": "A podcast player for iPhone and iPad, for people who love spoken-word shows. Read along with transcripts, find any word, and see chapters, credits and live shows. No ads in the app, no data collected.",
+    "appUrl": "https://podsmith.info/",
+    "appIconUrl": "podsmith.png",
+    "platforms": [
+      "Mobile",
+      "iOS",
+      "iPad OS"
+    ],
+    "platformLinks": {
+      "iOS": "https://apps.apple.com/app/id6830743495"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Podsmith%20shows%20them%20in%20step%20with%20the%20audio"
+      },
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Jump%20to%20a%20part%20of%20the%20episode"
+      },
+      {
+        "elementName": "Person",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Who%20hosts%2C%20who%27s%20a%20guest"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=A%20link%20to%20the%20show%27s%20own%20page%20for%20donations"
+      },
+      {
+        "elementName": "Podroll",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Shows%20the%20host%20recommends%2C%20listed%20on"
+      },
+      {
+        "elementName": "Soundbite",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Short%20clips%20the%20show%20picked"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Podsmith%20lists%20them%20under%20Other%20versions"
+      },
+      {
+        "elementName": "Live Item",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Shows%20that%20stream%20live%20list%20their%20streams"
+      },
+      {
+        "elementName": "Update Frequency",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=A%20show%20can%20say%20how%20often%20it%20posts"
+      },
+      {
+        "elementName": "Season",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Season%20and%20episode%20numbers%2C%20location%20and%20trailers"
+      },
+      {
+        "elementName": "Episode",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Season%20and%20episode%20numbers%2C%20location%20and%20trailers"
+      },
+      {
+        "elementName": "Location",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Season%20and%20episode%20numbers%2C%20location%20and%20trailers"
+      },
+      {
+        "elementName": "Trailer",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Season%20and%20episode%20numbers%2C%20location%20and%20trailers"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=This%20needs%20a%20Podcast%20Index%20key%20in%20Settings"
+      }
+    ]
+  },
+  {
     "appName": "Listenbox",
     "appType": [
       "hosting",
