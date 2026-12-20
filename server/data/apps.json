@@ -6142,7 +6142,7 @@
       "podcast player",
       "website"
     ],
-    "tagLine": "Open podcast app with Podcasting 2.0 chapters, transcripts, cast, funding, trailers, license metadata, update frequency, GUID, Podping, alternate enclosures, search, soundbites and value metadata.",
+    "tagLine": "Open podcast app with Podcasting 2.0 chapters, transcripts, cast, funding, trailers, license metadata, update frequency, GUID, Podping, alternate enclosures, search, soundbites, value metadata, live items, podroll recommendations, publisher attribution, content links, episode and season labels, locations, social interact, chat and images.",
     "appUrl": "https://podscud.com",
     "appIconUrl": "podscud.png",
     "platforms": [
@@ -6199,6 +6199,45 @@
       },
       {
         "elementName": "Value"
+      },
+      {
+        "elementName": "Episode"
+      },
+      {
+        "elementName": "Season"
+      },
+      {
+        "elementName": "Location"
+      },
+      {
+        "elementName": "Txt"
+      },
+      {
+        "elementName": "Social Interact"
+      },
+      {
+        "elementName": "Chat"
+      },
+      {
+        "elementName": "Image"
+      },
+      {
+        "elementName": "Live Item"
+      },
+      {
+        "elementName": "Podroll"
+      },
+      {
+        "elementName": "Remote Item"
+      },
+      {
+        "elementName": "Publisher"
+      },
+      {
+        "elementName": "Content Link"
+      },
+      {
+        "elementName": "Medium"
       }
     ]
   }
