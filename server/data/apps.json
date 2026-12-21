@@ -6147,5 +6147,129 @@
       { "elementName": "GUID", "elementURL": "https://hub.prosper-social.com/createurs/podcasts#podcast-guid" },
       { "elementName": "Funding", "elementURL": "https://hub.prosper-social.com/createurs/podcasts#podcast-funding" }
     ]
+  },
+  {
+    "appName": "Podscud",
+    "appType": [
+      "app",
+      "podcast player",
+      "website"
+    ],
+    "tagLine": "Podcast app with Podcasting 2.0 chapters, transcripts, cast, funding, trailers, license metadata, update frequency, GUID, Podping, alternate enclosures, search, soundbites, live items, podroll recommendations, publisher attribution, content links, episode and season labels, locations, social interact, chat and images.",
+    "appUrl": "https://podscud.com",
+    "appIconUrl": "podscud.png",
+    "platforms": [
+      "Web",
+      "iOS",
+      "iPad OS",
+      "Android"
+    ],
+    "platformLinks": {
+      "Web": "https://podscud.com",
+      "iOS": "https://apps.apple.com/us/app/podscud-podcast-player/id6837973897",
+      "Android": "https://play.google.com/store/apps/details?id=com.podscud.app"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://podscud.com/features/podcasting2#chapters"
+      },
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://podscud.com/features/podcasting2#transcripts"
+      },
+      {
+        "elementName": "Person",
+        "elementURL": "https://podscud.com/features/podcasting2#people"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://podscud.com/features/podcasting2#funding"
+      },
+      {
+        "elementName": "Trailer",
+        "elementURL": "https://podscud.com/features/podcasting2#trailers"
+      },
+      {
+        "elementName": "License",
+        "elementURL": "https://podscud.com/features/podcasting2#license"
+      },
+      {
+        "elementName": "Update Frequency",
+        "elementURL": "https://podscud.com/features/podcasting2#update-frequency"
+      },
+      {
+        "elementName": "Podping",
+        "elementURL": "https://podscud.com/features/podcasting2#podping"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://podscud.com/features/podcasting2#video"
+      },
+      {
+        "elementName": "GUID",
+        "elementURL": "https://podscud.com/features/podcasting2#podcast-guid"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://podscud.com/features/podcasting2#search"
+      },
+      {
+        "elementName": "Block",
+        "elementURL": "https://podscud.com/features/podcasting2#block"
+      },
+      {
+        "elementName": "Soundbite",
+        "elementURL": "https://podscud.com/features/podcasting2#soundbites"
+      },
+      {
+        "elementName": "Episode",
+        "elementURL": "https://podscud.com/features/podcasting2#episode-labels"
+      },
+      {
+        "elementName": "Season",
+        "elementURL": "https://podscud.com/features/podcasting2#season-names"
+      },
+      {
+        "elementName": "Location",
+        "elementURL": "https://podscud.com/features/podcasting2#locations"
+      },
+      {
+        "elementName": "Txt",
+        "elementURL": "https://podscud.com/features/podcasting2#ai-disclosure"
+      },
+      {
+        "elementName": "Social Interact",
+        "elementURL": "https://podscud.com/features/podcasting2#social-interact"
+      },
+      {
+        "elementName": "Chat",
+        "elementURL": "https://podscud.com/features/podcasting2#chat"
+      },
+      {
+        "elementName": "Image",
+        "elementURL": "https://podscud.com/features/podcasting2#artwork"
+      },
+      {
+        "elementName": "Live Item",
+        "elementURL": "https://podscud.com/features/podcasting2#live"
+      },
+      {
+        "elementName": "Podroll",
+        "elementURL": "https://podscud.com/features/podcasting2#recommendations"
+      },
+      {
+        "elementName": "Remote Item",
+        "elementURL": "https://podscud.com/features/podcasting2#recommendations"
+      },
+      {
+        "elementName": "Publisher",
+        "elementURL": "https://podscud.com/features/podcasting2#publisher"
+      },
+      {
+        "elementName": "Content Link",
+        "elementURL": "https://podscud.com/features/podcasting2#content-links"
+      }
+    ]
   }
 ]
