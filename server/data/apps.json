@@ -1348,27 +1348,6 @@
     ]
   },
   {
-    "appName": "Ivy.fm",
-    "appType": ["app"],
-    "appUrl": "https://ivy.fm",
-    "appIconUrl": "ivyfm.jpg",
-    "platforms": ["Web"],
-    "supportedElements": [
-      {
-        "elementName": "Chapters",
-        "elementURL": "https://twitter.com/ivypodcasts/status/1409566617143590915"
-      },
-      {
-        "elementName": "Funding",
-        "elementURL": "https://x.com/ivypodcasts/status/1376280859620339719"
-      },
-      {
-        "elementName": "Person",
-        "elementURL": "https://x.com/ivypodcasts/status/1376280859620339719"
-      }
-    ]
-  },
-  {
     "appName": "Anytime Podcast Player",
     "appType": ["app", "podcast player", "open source"],
     "appUrl": "https://anytimeplayer.app",
@@ -1411,7 +1390,7 @@
     "appIconUrl": "podlp.png",
     "platforms": ["Mobile", "KaiOS", "Cloud Phone", "Android"],
     "platformLinks": {
-      "KaiOS": "https://www.kaiostech.com/store/apps/?bundle_id=com.podlp.podlp",
+      "KaiOS": "https://consumer.kaiostech.com/store/",
       "Android": "https://apk.podlp.app"
     },
     "supportedElements": [
@@ -2412,7 +2391,7 @@
   },
   {
     "appName": "Alby",
-    "appType": ["node hosting", "podcaster wallet"],
+    "appType": ["node hosting", "podcaster wallet", "open source"],
     "tagLine": "The simplest way to receive boostagrams from your listeners.",
     "appUrl": "https://getalby.com/",
     "appIconUrl": "alby.png",
@@ -2420,7 +2399,7 @@
     "supportedElements": [
       {
         "elementName": "Value",
-        "elementURL": "https://blog.getalby.com/bitcoin-payments-for-podcasters-with-alby/?_from=PI"
+        "elementURL": "https://guides.getalby.com/creators/value-for-value-podcaster-guide/?_from=PI"
       }
     ]
   },
@@ -2797,78 +2776,6 @@
     ]
   },
   {
-    "appName": "RSS Blue",
-    "appType": ["hosting"],
-    "appUrl": "https://rssblue.com",
-    "appIconUrl": "rssblue.png",
-    "platforms": ["Web"],
-    "supportedElements": [
-      {
-        "elementName": "Transcript",
-        "elementURL": "https://rssblue.com/help/episode-metadata#transcript"
-      },
-      {
-        "elementName": "Locked",
-        "elementURL": "https://rssblue.com/help/podcast-metadata#locked"
-      },
-      {
-        "elementName": "Funding",
-        "elementURL": "https://rssblue.com/help/podcast-metadata#funding-url"
-      },
-      {
-        "elementName": "Chapters",
-        "elementURL": "https://rssblue.com/help/episode-metadata#chapters-data"
-      },
-      {
-        "elementName": "Location",
-        "elementURL": "https://rssblue.com/help/podcast-metadata#location"
-      },
-      {
-        "elementName": "GUID",
-        "elementURL": "https://rssblue.com/help/podcasting-2.0#progress-2"
-      },
-      {
-        "elementName": "Value",
-        "elementURL": "https://rssblue.com/help/podcast-metadata#lightning-node"
-      },
-      {
-        "elementName": "Medium"
-      },
-      {
-        "elementName": "OP3",
-        "elementURL": "https://rssblue.com/help/analytics"
-      },
-      {
-        "elementName": "Txt",
-        "elementURL": "https://rssblue.com/help/podcast-metadata#txt-records"
-      },
-      {
-        "elementName": "Podping",
-        "elementURL": "https://rssblue.com/blog/podping-is-live"
-      },
-      {
-        "elementName": "Wallet Switching (VTS)",
-        "elementURL": "https://rssblue.com/help/music-shows"
-      },
-      {
-        "elementName": "Search",
-        "elementURL": "https://rssblue.com/help/music-shows"
-      },
-      {
-        "elementName": "Season",
-        "elementURL": "https://rssblue.com/help/episode-metadata#season-and-episode-numbers"
-      },
-      {
-        "elementName": "Episode",
-        "elementURL": "https://rssblue.com/help/episode-metadata#season-and-episode-numbers"
-      },
-      {
-        "elementName": "Live Item",
-        "elementURL": "https://rssblue.com/help/livestreams"
-      }
-    ]
-  },
-  {
     "appName": "Taddy Podcast API",
     "appType": ["directory"],
     "appUrl": "https://taddy.org/developers/podcast-api",
@@ -3034,15 +2941,14 @@
     "supportedElements": [
       {
         "elementName": "OP3",
-        "elementURL": "https://help.podlink.com/article/9-sorting"
+        "elementURL": "https://feedback.podlink.com/hc/articles/getting-started/sorting"
       },
       {
         "elementName": "Search",
-        "elementURL": "https://help.podlink.com/article/4-searching"
+        "elementURL": "https://feedback.podlink.com/hc/articles/getting-started/searching"
       },
       {
-        "elementName": "Live Item",
-        "elementURL": "https://help.podlink.com/article/14-live"
+        "elementName": "Live Item"
       },
       {
         "elementName": "Block"
@@ -3100,7 +3006,7 @@
     "supportedElements": [
       {
         "elementName": "Transcript",
-        "elementURL": "https://help.spreaker.com/en/articles/7136497-how-to-use-musixmatch-to-transcribe-your-podcast"
+        "elementURL": "https://help.spreaker.com/en/articles/6886489-podcast-transcript"
       }
     ]
   },
@@ -3163,22 +3069,6 @@
     ]
   },
   {
-    "appName": "Turtlecast",
-    "appType": ["app", "podcast player"],
-    "appUrl": "https://aurelian.audio/",
-    "appIconUrl": "turtlecast.png",
-    "platforms": ["Mobile", "Android"],
-    "platformLinks": {
-      "Android": "https://play.google.com/store/apps/details?id=com.bluckapps.turtlecast"
-    },
-    "supportedElements": [
-      {
-        "elementName": "Search",
-        "elementURL": "https://aurelian.audio/"
-      }
-    ]
-  },
-  {
     "appName": "TrueFans",
     "appType": ["app", "website", "podcast player", "rss proxy", "video", "hosting"],
     "appUrl": "https://truefans.fm",
@@ -3194,9 +3084,7 @@
       "Linux"
     ],
     "platformLinks": {
-      "iOS": "https://apps.apple.com/app/truefans-fm/id6747340246",
-      "Android": "https://play.google.com/store/apps/details?id=fm.truefans.twa"
-    },
+      "iOS": "https://apps.apple.com/app/truefans-fm/id6747340246"
     "supportedElements": [
       {
         "elementName": "Funding",
@@ -3426,7 +3314,7 @@
     "platforms": ["Web", "Linux", "Umbrel", "Start9"],
     "platformLinks": {
       "Umbrel": "https://apps.umbrel.com/app/ipfs-podcasting",
-      "Start9": "https://marketplace.start9.com/ipfs-podcasting"
+      "Start9": "https://marketplace.start9.com/"
     },
     "supportedElements": [
       {
@@ -3746,7 +3634,6 @@
     "appIconUrl": "podhome.png",
     "platforms": ["Android", "Mobile", "iOS"],
     "platformLinks": {
-      "Android": "https://play.google.com/store/apps/details?id=com.podhome.player",
       "iOS": "https://apps.apple.com/app/podhome-podcast-player/id6736411073"
     },
     "supportedElements": [
@@ -4589,32 +4476,6 @@
     ]
   },
   {
-    "appName": "PodRank",
-    "appType": ["podcast player", "app", "directory"],
-    "appUrl": "https://www.podrank.co/",
-    "appIconUrl": "podrank.png",
-    "platforms": ["iOS"],
-    "tagLine": "save time and know before you listen.",
-    "supportedElements": [
-      {
-        "elementName": "Search",
-        "elementURL": "https://www.podrank.co/features/ai-powered-search"
-      },
-      {
-        "elementName": "Episode",
-        "elementURL": "https://www.podrank.co/features/rss-subscriptions"
-      },
-      {
-        "elementName": "Transcript",
-        "elementURL": "https://www.podrank.co/features/ai-insights"
-      },
-      {
-        "elementName": "Chapters",
-        "elementURL": "https://www.podrank.co/features/ai-insights"
-      }
-    ]
-  },
-  {
     "appName": "V4V Music",
     "appType": ["music player", "app", "website"],
     "appUrl": "https://v4vmusic.com/",
@@ -4702,7 +4563,7 @@
     "tagLine": "Online tool for exporting mp3 ID3 chapters to Podcasting 2.0 JSON.",
     "platforms": ["Web"],
     "platformLinks": {
-      "Web": "https://mp3chapters.github.io/s"
+      "Web": "https://mp3chapters.github.io/"
     },
     "supportedElements": [
       {
