@@ -1,5 +1,26 @@
 [
   {
+    "appName": "Dark Night Audio",
+    "appType": [
+      "website",
+      "directory"
+    ],
+    "tagLine": "A curated directory of paranormal, true crime, folklore and horror podcasts, made by fans for fans. Every episode is read in full before it's listed, with content warnings and honest AI-voice labels.",
+    "appUrl": "https://darknightaudio.com",
+    "appIconUrl": "darknightaudio.png",
+    "platforms": [
+      "Web"
+    ],
+    "supportedElements": [
+      {
+        "elementName": "Block"
+      },
+      {
+        "elementName": "Funding"
+      }
+    ]
+  },
+  {
     "appName": "Podsmith",
     "appType": [
       "app",
