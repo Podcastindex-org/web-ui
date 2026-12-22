@@ -1,5 +1,30 @@
 [
   {
+    "appName": "Clearcast",
+    "appType": [
+      "podcast player",
+      "app"
+    ],
+    "tagLine": "Podcast player that finds the ad breaks in each episode. Skip them, or keep them on for the shows you want to support.",
+    "appUrl": "https://clearcast.pro",
+    "appIconUrl": "clearcast.png",
+    "platforms": [
+      "Mobile",
+      "iOS",
+      "Android"
+    ],
+    "platformLinks": {
+      "iOS": "https://apps.apple.com/app/id6762140704",
+      "Android": "https://play.google.com/store/apps/details?id=pro.clearcast.app"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://clearcast.pro/support#podcast-chapters"
+      }
+    ]
+  },
+  {
     "appName": "Podsmith",
     "appType": [
       "app",
