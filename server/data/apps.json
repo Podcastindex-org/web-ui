@@ -56,23 +56,19 @@
       },
       {
         "elementName": "Season",
-        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Season%20and%20episode%20numbers%2C%20location%20and%20trailers"
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Shown%20with%20each%20episode"
       },
       {
         "elementName": "Episode",
-        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Season%20and%20episode%20numbers%2C%20location%20and%20trailers"
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Shown%20with%20each%20episode"
       },
       {
         "elementName": "Location",
-        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Season%20and%20episode%20numbers%2C%20location%20and%20trailers"
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Where%20a%20show%20was%20recorded"
       },
       {
         "elementName": "Trailer",
-        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=Season%20and%20episode%20numbers%2C%20location%20and%20trailers"
-      },
-      {
-        "elementName": "Search",
-        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=This%20needs%20a%20Podcast%20Index%20key%20in%20Settings"
+        "elementURL": "https://podsmith.info/podcasting20.html#:~:text=A%20Trailer%20button%20on%20the%20show%27s%20page"
       }
     ]
   },
