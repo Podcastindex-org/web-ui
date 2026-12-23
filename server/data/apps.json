@@ -13,13 +13,16 @@
     ],
     "supportedElements": [
       {
-        "elementName": "Block"
+        "elementName": "Block",
+        "elementURL": "https://darknightaudio.com/podcasting-2-0#block"
       },
       {
-        "elementName": "Funding"
+        "elementName": "Funding",
+        "elementURL": "https://darknightaudio.com/podcasting-2-0#funding"
       },
       {
-        "elementName": "Search"
+        "elementName": "Search",
+        "elementURL": "https://darknightaudio.com/podcasting-2-0#search"
       }
     ]
   },
