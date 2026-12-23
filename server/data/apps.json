@@ -733,8 +733,8 @@
   },
   {
     "appName": "Up Next",
-    "appType": ["podcast player", "app"],
-    "appUrl": "https://extremelysuccessfulapps.com",
+    "appType": ["podcast player", "app", "open source"],
+    "appUrl": "https://extremelysuccessfulapps.com/up-next/",
     "appIconUrl": "UpNext.png",
     "platforms": ["iOS"],
     "platformLinks": {
@@ -743,7 +743,9 @@
 "supportedElements": [
   { "elementName": "Alternate Enclosure" },
   { "elementName": "Block" },
-  { "elementName": "Chapters" },
+  { "elementName": "Chapters",
+    "elementURL": "https://github.com/holgerkrupp/PodcastClient/blob/main/PodcastFeactures.md"  
+  },
   { "elementName": "Chat" },
   { "elementName": "Content Link" },
   { "elementName": "Episode" },
@@ -751,7 +753,9 @@
   { "elementName": "GUID" },
   { "elementName": "Image" },
   { "elementName": "License" },
-  { "elementName": "Live Item" },
+  { "elementName": "Live Item",
+    "elementURL": "https://github.com/holgerkrupp/PodcastClient/blob/main/Docs/LivePodcastPodping.md"  
+  },
   { "elementName": "Location" },
   { "elementName": "Locked" },
   { "elementName": "Medium" },
