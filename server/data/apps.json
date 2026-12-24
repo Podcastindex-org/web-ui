@@ -1,4 +1,29 @@
 [
+  {
+    "appName": "LeanCast",
+    "appType": [
+      "hosting"
+    ],
+    "tagLine": "Podcast hosting for $5 a month. Keep all your shows on one account, with chapters, transcripts, download stats, a page for each show and easy importing from another host.",
+    "appUrl": "https://leancast.net/",
+    "appIconUrl": "leancast.png",
+    "platforms": [
+      "Web"
+    ],
+    "platformLinks": {
+      "Web": "https://leancast.net/"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://leancast.net/resources/podcast-chapters"
+      },
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://leancast.net/features#:~:text=Your%20RSS%20feed%20includes%20chapters"
+      }
+    ]
+  },
     {
         "appName": "Dappercast",
         "appType": [
