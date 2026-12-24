@@ -25,6 +25,33 @@
     ]
   },
   {
+    "appName": "Dark Night Audio",
+    "appType": [
+      "website",
+      "directory"
+    ],
+    "tagLine": "A curated directory of paranormal, true crime, folklore and horror podcasts, made by fans for fans. Every episode is read in full before it's listed, with content warnings and honest AI-voice labels.",
+    "appUrl": "https://darknightaudio.com",
+    "appIconUrl": "darknightaudio.png",
+    "platforms": [
+      "Web"
+    ],
+    "supportedElements": [
+      {
+        "elementName": "Block",
+        "elementURL": "https://darknightaudio.com/podcasting-2-0#block"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://darknightaudio.com/podcasting-2-0#funding"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://darknightaudio.com/podcasting-2-0#search"
+      }
+    ]
+  },
+  {
     "appName": "Podsmith",
     "appType": [
       "app",
@@ -758,8 +785,8 @@
   },
   {
     "appName": "Up Next",
-    "appType": ["podcast player", "app"],
-    "appUrl": "https://extremelysuccessfulapps.com",
+    "appType": ["podcast player", "app", "open source"],
+    "appUrl": "https://extremelysuccessfulapps.com/up-next/",
     "appIconUrl": "UpNext.png",
     "platforms": ["iOS"],
     "platformLinks": {
@@ -768,7 +795,9 @@
 "supportedElements": [
   { "elementName": "Alternate Enclosure" },
   { "elementName": "Block" },
-  { "elementName": "Chapters" },
+  { "elementName": "Chapters",
+    "elementURL": "https://github.com/holgerkrupp/PodcastClient/blob/main/PodcastFeactures.md"  
+  },
   { "elementName": "Chat" },
   { "elementName": "Content Link" },
   { "elementName": "Episode" },
@@ -776,7 +805,9 @@
   { "elementName": "GUID" },
   { "elementName": "Image" },
   { "elementName": "License" },
-  { "elementName": "Live Item" },
+  { "elementName": "Live Item",
+    "elementURL": "https://github.com/holgerkrupp/PodcastClient/blob/main/Docs/LivePodcastPodping.md"  
+  },
   { "elementName": "Location" },
   { "elementName": "Locked" },
   { "elementName": "Medium" },
