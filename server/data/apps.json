@@ -1,4 +1,31 @@
 [
+    {
+        "appName": "Dappercast",
+        "appType": [
+            "app",
+            "podcast player"
+        ],
+        "tagLine": "The podcast player with manners, for iPhone and Apple Watch. Sort new episodes in an Inbox, play them in your own Lineup, choose the chapters you want to hear and keep a passage in the podcast's own words. Ads are marked, never skipped by themselves. German and English, no account, no tracking.",
+        "appUrl": "https://dappercast.app/en/",
+        "appIconUrl": "dappercast.png",
+        "platforms": [
+            "Mobile",
+            "iOS"
+        ],
+        "platformLinks": {
+            "iOS": "https://apps.apple.com/app/id6833945132"
+        },
+        "supportedElements": [
+            {
+                "elementName": "Chapters",
+                "elementURL": "https://dappercast.app/en/podcasters/#chapters"
+            },
+            {
+                "elementName": "Transcript",
+                "elementURL": "https://dappercast.app/en/podcasters/#transcripts"
+            }
+        ]
+    },
   {
     "appName": "Dark Night Audio",
     "appType": [
