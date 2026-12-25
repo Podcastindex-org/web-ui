@@ -19,7 +19,8 @@
         "elementURL": "https://leancast.net/resources/podcast-chapters"
       },
       {
-        "elementName": "Locked"
+        "elementName": "Locked",
+        "elementURL": "https://leancast.net/resources/switch-podcast-hosts#podcast-lock"
       },
       {
         "elementName": "Transcript",
