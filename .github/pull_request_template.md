@@ -20,3 +20,4 @@ Mark this accordingly, I have:
 - [ ] 💌 added a short `tagLine` describing my platform/app/project.
 - [ ] 🗓️ make sure that the tags I'm declaring are live on my `platformLinks`, and are not on beta o pending publication.
 - [ ] ✴️ added `open source` to the `appType` if my project it's FLOSS.
+  - [ ] also, if my app supports Android, consider publishing it on F-Droid.
