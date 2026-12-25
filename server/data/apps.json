@@ -1,5 +1,29 @@
 [
   {
+    "appName": "Atheer Podcasts",
+    "appType": [
+      "app",
+      "podcast player"
+    ],
+    "tagLine": "Follow Arabic and English podcasts line by line with synced transcripts on iPhone and iPad.",
+    "appUrl": "https://atheerapp.org/",
+    "appIconUrl": "atheer.png",
+    "platforms": [
+      "Mobile",
+      "iOS",
+      "iPad OS"
+    ],
+    "platformLinks": {
+      "iOS": "https://apps.apple.com/app/id6760922966"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://atheerapp.org/guides/podcast-transcripts/"
+      }
+    ]
+  },
+  {
     "appName": "LeanCast",
     "appType": [
       "hosting"
