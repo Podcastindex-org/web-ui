@@ -1,5 +1,33 @@
 [
     {
+        "appName": "GlassCast",
+        "appType": [
+            "app",
+            "podcast player",
+            "open source"
+        ],
+        "tagLine": "A free Android podcast app with no ads, where the whole app takes its colors from each show's cover.",
+        "appUrl": "https://theglassmaker.github.io/glasscast/",
+        "appIconUrl": "glasscast.png",
+        "platforms": [
+            "Mobile",
+            "Android"
+        ],
+        "platformLinks": {
+            "Android": "https://github.com/theglassmaker/GlassCast-for-Android/releases/latest"
+        },
+        "supportedElements": [
+            {
+                "elementName": "Chapters",
+                "elementURL": "https://theglassmaker.github.io/glasscast/podcasters/#chapters"
+            },
+            {
+                "elementName": "Transcript",
+                "elementURL": "https://theglassmaker.github.io/glasscast/podcasters/#transcript"
+            }
+        ]
+    },
+    {
         "appName": "Dappercast",
         "appType": [
             "app",
