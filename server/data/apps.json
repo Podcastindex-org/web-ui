@@ -19,6 +19,9 @@
         "elementURL": "https://leancast.net/resources/podcast-chapters"
       },
       {
+        "elementName": "Locked"
+      },
+      {
         "elementName": "Transcript",
         "elementURL": "https://leancast.net/resources/podcast-transcripts"
       }
