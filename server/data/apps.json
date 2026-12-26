@@ -1,5 +1,50 @@
 [
   {
+    "appName": "Podcini.A",
+    "appType": ["app", "podcast player", "open source"],
+    "tagLine": "Your premier podcast/media instrument, open-source, no ads, no tracking, now extensible, capable of handling external sources",
+    "appUrl": "https://github.com/XilinJia/Podcini.A",
+    "appIconUrl": "Podcini.png",
+    "platforms": ["Android"],
+    "platformLinks": {
+      "f-droid": "https://f-droid.org/en/packages/ac.mdiq.Podcini.A/"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://github.com/XilinJia/Podcini.A/blob/main/app/src/main/kotlin/ac/mdiq/podcini/ui/compose/Episodes.kt"
+      },
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://github.com/XilinJia/Podcini.A/blob/main/app/src/main/kotlin/ac/mdiq/podcini/ui/compose/Episodes.kt"
+      },
+      {
+        "elementName": "Search",
+        "elementURL": "https://github.com/XilinJia/Podcini.A/blob/main/app/src/main/kotlin/ac/mdiq/podcini/sourcing/searcher/FeedSearcher.kt"
+      },
+      {
+        "elementName": "Image",
+        "elementURL": "https://github.com/XilinJia/Podcini.A/blob/main/app/src/main/kotlin/ac/mdiq/podcini/ui/compose/Episodes.kt"
+      },
+      {
+        "elementName": "Medium",
+        "elementURL": "https://github.com/XilinJia/Podcini.A/blob/main/app/src/main/kotlin/ac/mdiq/podcini/sourcing/feed/PodcastHandler.kt"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://github.com/XilinJia/Podcini.A/blob/main/app/src/main/kotlin/ac/mdiq/podcini/ui/screens/FeedDetailsScreen.kt"
+      },
+      {
+        "elementName": "GUID",
+        "elementURL": "https://github.com/XilinJia/Podcini.A/blob/main/app/src/main/kotlin/ac/mdiq/podcini/sourcing/feed/PodcastHandler.kt"
+      },
+      {
+        "elementName": "Txt",
+        "elementURL": "https://github.com/XilinJia/Podcini.A/blob/main/app/src/main/kotlin/ac/mdiq/podcini/sourcing/feed/PodcastHandler.kt"
+      }
+    ]
+  },
+  {
     "appName": "LeanCast",
     "appType": [
       "hosting"
