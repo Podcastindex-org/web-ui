@@ -6338,5 +6338,46 @@
         "elementURL": "https://podscud.com/features/podcasting2#content-links"
       }
     ]
+  },
+  {
+    "appName": "hearthis.at",
+    "appType": [
+      "hosting"
+    ],
+    "tagLine": "A platform for sharing music, DJ mixes, radio shows and podcasts. Every profile and set can have its own podcast feed.",
+    "appUrl": "https://hearthis.at/",
+    "appIconUrl": "hearthis.png",
+    "platforms": [
+      "Web"
+    ],
+    "platformLinks": {
+      "Web": "https://hearthis.at/"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://hearthis.at/faq/#collapse135"
+      },
+      {
+        "elementName": "Funding",
+        "elementURL": "https://hearthis.at/faq/#collapse135"
+      },
+      {
+        "elementName": "GUID",
+        "elementURL": "https://hearthis.at/faq/#collapse135"
+      },
+      {
+        "elementName": "Medium",
+        "elementURL": "https://hearthis.at/faq/#collapse135"
+      },
+      {
+        "elementName": "Person",
+        "elementURL": "https://hearthis.at/faq/#collapse135"
+      },
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://hearthis.at/faq/#collapse135"
+      }
+    ]
   }
 ]
