@@ -24,6 +24,10 @@
             {
                 "elementName": "Transcript",
                 "elementURL": "https://theglassmaker.github.io/glasscast/podcasters/#transcript"
+            },
+            {
+                "elementName": "GUID",
+                "elementURL": "https://theglassmaker.github.io/glasscast/podcasters/#guid"
             }
         ]
     },
