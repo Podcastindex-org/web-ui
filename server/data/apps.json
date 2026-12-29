@@ -1573,7 +1573,7 @@
   },
   {
     "appName": "JumpLink",
-    "appType": ["app"],
+    "appType": ["app", "other"],
     "appUrl": "https://jump.link",
     "appIconUrl": "jumplink.png",
     "platforms": ["Web"],
@@ -2267,7 +2267,7 @@
   },
   {
     "appName": "Podcast Chapters",
-    "appType": ["app"],
+    "appType": ["app", "other"],
     "appUrl": "https://chaptersapp.com",
     "appIconUrl": "chaptersapp.jpg",
     "platforms": ["macOS"],
@@ -2863,7 +2863,7 @@
   },
   {
     "appName": "PodBrowser",
-    "appType": ["app", "open source"],
+    "appType": ["app", "open source", "other"],
     "appUrl": "https://sources.vsta.org:7100/browser/home?_from=PI",
     "appIconUrl": "podcastindex.jpg",
     "tagLine": "Lean and mean player, all about finding/playing podcasts.",
@@ -2942,7 +2942,7 @@
   },
   {
     "appName": "BoostCLI",
-    "appType": ["app", "open source"],
+    "appType": ["app", "open source", "other"],
     "appUrl": "https://github.com/valcanobacon/BoostCLI",
     "appIconUrl": "boostcli.png",
     "platforms": ["Linux", "macOS", "Windows"],
@@ -3236,15 +3236,13 @@
   },
   {
     "appName": "Musixmatch Podcasts",
-    "appType": ["app"],
+    "appType": ["app", "other"],
     "appUrl": "https://podcasts.musixmatch.com",
     "appIconUrl": "musixmatch.svg",
     "platforms": ["Web"],
     "supportedElements": [
       {
-        "elementName": "Transcript",
-        "elementURL": "https://help.spreaker.com/en/articles/6886489-podcast-transcript"
-      }
+        "elementName": "Transcript"
     ]
   },
   {
@@ -3738,7 +3736,7 @@
   },
   {
     "appName": "The Split Kit",
-    "appType": ["app", "open source", "website"],
+    "appType": ["app", "open source", "other", "website"],
     "appUrl": "https://www.thesplitkit.com",
     "appIconUrl": "split-kit.png",
     "tagLine": "Empower Your Projects with Lightning Network Boostagrams.",    
@@ -4242,7 +4240,7 @@
   },
   {
     "appName": "Cooler Podcast player",
-    "appType": ["app"],
+    "appType": ["app", "podcast player"],
     "appUrl": "https://cooler.fm?_from=PI",
     "appIconUrl": "cooler.webp",
     "platforms": ["iOS"],
@@ -4675,7 +4673,7 @@
   },
   {
     "appName": "RadioPort",
-    "appType": ["app"],
+    "appType": ["app", "podcast player"],
     "appUrl": "https://www.radioport.app/",
     "platforms": ["iOS", "Web"],
     "platformLinks": {
@@ -4691,7 +4689,7 @@
   },
   {
     "appName": "Skimr",
-    "appType": ["app"],
+    "appType": ["app", "podcast player"],
     "appUrl": "https://skimr.app",
     "platforms": ["iOS"],
     "platformLinks": {
@@ -4887,7 +4885,7 @@
   },
   {
     "appName": "Car Curious",
-    "appType": ["app", "website"],
+    "appType": ["app", "podcast player","website"],
     "tagLine": "Smart annotations and searchable transcripts for automotive podcasts",
     "appUrl": "https://getcarcurious.com",
     "appIconUrl": "carcurious.png",
@@ -5410,7 +5408,7 @@
   },
   {
     "appName": "Argo",
-    "appType": ["app"],
+    "appType": ["app", "other"],
     "tagLine": "Create Podcasting 2.0 chapter files — timecodes, links and images",
     "appUrl": "https://getargo.app",
     "appIconUrl": "argo.png",
