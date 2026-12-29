@@ -6465,5 +6465,22 @@
         "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#episode"
       }
     ]
+  },
+  {
+    "appName": "Podcast Transcriber (Apify)",
+    "appType": [
+      "other"
+    ],
+    "tagLine": "Makes SRT, VTT and text transcripts from a podcast's RSS feed or Apple Podcasts link, ready for the podcast:transcript tag. 25 languages, optional speaker labels. $0.005 per minute.",
+    "appUrl": "https://apify.com/gibbsindustries/audio-video-to-text",
+    "appIconUrl": "podcast-transcriber-apify.png",
+    "platforms": [
+      "Web"
+    ],
+    "supportedElements": [
+      {
+        "elementName": "Transcript"
+      }
+    ]
   }
 ]
