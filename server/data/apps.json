@@ -6411,5 +6411,59 @@
         "elementURL": "https://hearthis.at/faq/#collapse135"
       }
     ]
+  },
+  {
+    "appName": "Hotel Pódcast",
+    "appType": ["hosting"],
+    "tagLine": "Podcast hosting with transcripts, chapters and alternate audio formats.",
+    "appUrl": "https://hotelpodcastap.com/",
+    "appIconUrl": "hotelpodcast.png",
+    "platforms": ["Web"],
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#transcript"
+      },
+      {
+        "elementName": "Chapters",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#chapters"
+      },
+      {
+        "elementName": "Alternate Enclosure",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#alternateEnclosure"
+      },
+      {
+        "elementName": "Soundbite",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#soundbite"
+      },
+      {
+        "elementName": "Person",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#person"
+      },
+      {
+        "elementName": "GUID",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#guid"
+      },
+      {
+        "elementName": "Locked",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#locked"
+      },
+      {
+        "elementName": "Medium",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#medium"
+      },
+      {
+        "elementName": "Txt",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#txt"
+      },
+      {
+        "elementName": "Season",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#season"
+      },
+      {
+        "elementName": "Episode",
+        "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#episode"
+      }
+    ]
   }
 ]
