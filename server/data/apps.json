@@ -6411,5 +6411,26 @@
         "elementURL": "https://hearthis.at/faq/#collapse135"
       }
     ]
+  },
+  {
+    "appName": "Idun Blue",
+    "appType": [
+      "hosting"
+    ],
+    "tagLine": "Podcast hosting next to your courses, website and email. Made in Sweden.",
+    "appUrl": "https://idunblue.com/en/",
+    "appIconUrl": "idunblue.png",
+    "platforms": [
+      "Web"
+    ],
+    "platformLinks": {
+      "Web": "https://idunblue.com/en/features/podcast/"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Transcript",
+        "elementURL": "https://idunblue.com/en/features/podcast/"
+      }
+    ]
   }
 ]
