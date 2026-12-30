@@ -97,6 +97,7 @@ export default class Value extends React.PureComponent<IProps, PodState> {
                     target="_blank"
                     href={wellKnownLink}
                     title="View Lightning Address details (LNURL-pay well-known endpoint)"
+                    aria-label="View Lightning Address details"
                   >ⓘ</a>
                 }
               </li>
