@@ -4,7 +4,7 @@ import ReactLoading from 'react-loading'
 import { Link } from 'react-router-dom'
 import Button from "../../components/Button"
 import ResultItem from "../../components/ResultItem"
-import { cleanSearchQuery, getImage, updateTitle } from '../../utils'
+import { cleanSearchQuery, encodeSearch, getImage, updateTitle } from '../../utils'
 import { authenticatedFetch } from '../../utils/auth'
 
 import './styles.scss'
@@ -105,7 +105,7 @@ export default class AddFeed extends React.PureComponent<IProps> {
     async addFeed(feed: string) {
         let result = null
         // noinspection SpellCheckingInspection
-        await authenticatedFetch(`/api/add/byfeedurl?url=${feed}`, {
+        await authenticatedFetch(`/api/add/byfeedurl?url=${encodeSearch(feed.trim())}`, {
             method: 'GET',
         })
             .then(res => res.text())
@@ -122,7 +122,7 @@ export default class AddFeed extends React.PureComponent<IProps> {
     async getPodcastInfo(feed: string) {
         let result = null
         // noinspection SpellCheckingInspection
-        await authenticatedFetch(`/api/podcasts/byfeedurl?url=${feed}`, {
+        await authenticatedFetch(`/api/podcasts/byfeedurl?url=${encodeSearch(feed.trim())}`, {
             method: 'GET',
         })
             .then(res => res.text())
@@ -245,7 +245,7 @@ export default class AddFeed extends React.PureComponent<IProps> {
                         <p>Feed {feed} added to queue</p>
                         <p>Description: {description}</p>
                         <p>View feed in <Link
-                            to={`/search?q=${feed}`}
+                            to={`/search?q=${encodeSearch(feed.trim())}`}
                         >search results
                         </Link>. <i>Note: will take some time before feed is first parsed.</i></p>
                     </div>

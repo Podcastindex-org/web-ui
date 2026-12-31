@@ -126,7 +126,7 @@ export default class Results extends React.PureComponent<IProps> {
 
     async getPodcastInfoGuid(guid: string) {
         // noinspection SpellCheckingInspection
-        let response = await authenticatedFetch(`/api/podcasts/byguid?guid=${guid}`, {
+        let response = await authenticatedFetch(`/api/podcasts/byguid?guid=${encodeSearch(guid)}`, {
             // credentials: 'same-origin',
             method: 'GET',
         })
@@ -188,7 +188,7 @@ export default class Results extends React.PureComponent<IProps> {
                     noURLSearchType ?
                         <p>
                             No results for your search term under type "{titleizeString(searchType)}", try
-                            searching <Link to={`/search?q=${query}&type=all`}>all data</Link>
+                            searching <Link to={`/search?q=${encodeSearch(query)}&type=all`}>all data</Link>
                         </p>
                         :
                         <p>{noResults}</p>
@@ -198,7 +198,7 @@ export default class Results extends React.PureComponent<IProps> {
                         <p>
                             {`Add ${query} to index? `}
                             <Link
-                                to={`/add?feed=${query}`}
+                                to={`/add?feed=${encodeSearch(query)}`}
                             >
                                 Click here
                             </Link>
