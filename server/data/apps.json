@@ -6464,5 +6464,23 @@
         "elementURL": "https://hotelpodcastap.com/en/podcasting-2-0/#episode"
       }
     ]
-  }
+  },
+  {
+    "appName": "Podtopia",
+    "appType": ["app", "podcast player"],
+    "appUrl": "https://www.hacfapps.com/apps/podtopia",
+    "appIconUrl": "podtopia.png",
+    "platforms": ["Android"],
+    "platformLinks": {
+      "Android": "https://play.google.com/store/apps/details?id=com.hacfapps.podtopia"
+    },
+    "supportedElements": [
+      {
+        "elementName": "Episode",
+      },
+      {
+        "elementName": "Search"
+      }
+    ]
+  },
 ]
